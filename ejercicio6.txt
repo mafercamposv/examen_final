@@ -1,0 +1,4 @@
+6.- Del archivo Gene_sequence.tsv cual el tamaño promedio del gene en strand reverse
+
+awk -F "\t" 'BEGIN{ s = 0 }; $5 ~ /reverse/ { s += ($4-$3) }; END{ print "mean: " s/NR };' Gene_sequence.tsv 
+mean: 447.939

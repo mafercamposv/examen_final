@@ -1,0 +1,9 @@
+2.-
+Del archivo Gene_sequence.tsv cuantas secuencias están en posición forward y cuantas en reverse
+
+awk -F "\t" '$5 ~ /forward/'  Gene_sequence.tsv | wc -l
+    2348
+
+ awk -F "\t" '$5 ~ /reverse/'  Gene_sequence.tsv | wc -l
+    2399
+

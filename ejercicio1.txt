@@ -1,0 +1,3 @@
+awk -F "\t" '$10 ~ /TGCAAGCGG/'  Gene_sequence.tsv | wc -l
+      18
+

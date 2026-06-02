@@ -1,0 +1,3 @@
+4.- Del archivo Gene_sequence.tsv Cuales nombres de producto "Product name" existen y cuantas veces están repetidos
+awk -F "\t" '{print $7}' Gene_sequence.tsv | sort | uniq -c 
+ 123 
